@@ -5,6 +5,6 @@ We hope tutorials can be helpful to start using [OCCAM MD](https://www.google.co
 **A Lipid Membrane Simulation Using the hybrid PF-MD Approach**
 
 The tutorial was written for the Winter School on the Physics of the Cell, January 20th-31th, 2020, Trento (Italy) by Antonio De Nicola.
-Instructions in PDF format and all files needed for the tutorial can be found in the directory `self_assembly_hPF_tutorial`.
+Instructions in PDF format and all files needed for the tutorial can be found in the directory `self_assembly_DPPC_tutorial`.
  
 
