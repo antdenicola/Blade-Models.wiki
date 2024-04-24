@@ -28,16 +28,18 @@ In this section, we provide an array of validated **_Hybrid Particle-Field Coars
 </td>
     <td>De Nicola, A.; Zhao, Y.; Kawakatsu, T.; Roccatano, D.; Milano, G. Hybrid Particle-Field Coarse-Grained Models for Biological Phospholipids. J. Chem. Theory Comput. 2011, 7 (9), 2947–2962. <a href="https://doi.org/10.1021/ct200132n"> doi</a></td>
   </tr>
-</tr>
+<tr>
     <td><img src="https://github.com/antdenicola/Blade-Models/assets/48933768/a4ea1ced-7e55-4c76-a6de-52b431712f53.png" width=40%, align="left"></td>
     <td>DOPC</td>
     <td>Small size bilayer in water: 204 DOPC, 1600 water beads</td>
     <td>De Nicola, A.; Zhao, Y.; Kawakatsu, T.; Roccatano, D.; Milano, G. Hybrid Particle-Field Coarse-Grained Models for Biological Phospholipids. J. Chem. Theory Comput. 2011, 7 (9), 2947–2962. <a href="https://doi.org/10.1021/ct200132n"> doi</a></td>
   </tr>
+<tr>
+    <td><img src="https://github.com/antdenicola/Blade-Models/assets/48933768/07fd7673-904c-4856-87c9-e1729875e9d7.png" width=40%, align="left"></td>
+    <td>DSPC</td>
+    <td>Small size bilayer in water: 204 DOPC, 1600 water beads</td>
+    <td>De Nicola, A.; Zhao, Y.; Kawakatsu, T.; Roccatano, D.; Milano, G. Hybrid Particle-Field Coarse-Grained Models for Biological Phospholipids. J. Chem. Theory Comput. 2011, 7 (9), 2947–2962. <a href="https://doi.org/10.1021/ct200132n"> doi</a></td>
+  </tr>
 </table>
 
-<p>To understand the example better, we have added borders to the table.</p>
-
-</body>
-</html>
 
